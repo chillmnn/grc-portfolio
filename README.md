@@ -4,7 +4,7 @@
 
 This repository holds sample GRC work products: policies, standards, risk assessments, framework gap assessments and mappings, third-party risk tools, and a complete information security audit lifecycle. They show how I approach governance and risk work end to end, from scoping and evidence collection through findings, control recommendations and executive reporting.
 
-> **About these documents:** every item here is a sample work product built for **fictional organizations**: "Cyber Compliance Professionals" as the consulting firm and "Acme International" as the client. They were developed through my **MCSI Certified Expert GRC Practitioner** coursework and independent practice. **No employer or client data is included.**
+> **About these documents:** every item here is a sample work product built for **fictional organizations**: "Cyber Compliance Professionals" as the consulting firm and "Acme International" as the client. They were developed through my coursework and independent contribution. **No employer or client data is included.**
 
 ---
 
